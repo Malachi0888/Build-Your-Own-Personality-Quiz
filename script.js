@@ -43,26 +43,23 @@ function displayResult() {
     explorer: {
       title: "You are The Explorer",
       description:
-        "You recharge through movement, novelty, and adventure. Your weekend is best spent outside, trying something new.",
-      emoji: "🧭"
+        "You recharge through movement, novelty, and adventure. Your weekend is best spent outside, trying something new."
     },
     creator: {
       title: "You are The Creator",
       description:
-        "You thrive on expression and inspiration. Your perfect weekend includes art, music, and meaningful experiences.",
-      emoji: "🎨"
+        "You thrive on expression and inspiration. Your perfect weekend includes art, music, and meaningful experiences."
     },
     chill: {
       title: "You are The Chill Planner",
       description:
-        "You value comfort and calm. Your ideal weekend is low-stress, cozy, and full of small joys.",
-      emoji: "☕"
+        "You value comfort and calm. Your ideal weekend is low-stress, cozy, and full of small joys."
     }
   };
 
   const result = outcomes[topCategory];
   resultContainer.innerHTML = `
-    <h3 class="mb-2">${result.emoji} ${result.title}</h3>
+    <h3 class="mb-2">${result.title}</h3>
     <p class="mb-0">${result.description}</p>
   `;
 }
